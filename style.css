@@ -515,7 +515,7 @@
 /* schematic design renders */
 .render-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
 .render-grid.four-up{grid-template-columns:repeat(4,1fr);}
-.render-item img{width:100%; height:auto; display:block; border-radius:6px; background:#fff;}
+.render-item img{width:100%; aspect-ratio:4/3; object-fit:cover; display:block; border-radius:6px; background:#fff;}
 .zoom-render{cursor:zoom-in; overflow:hidden; transition:box-shadow 0.25s ease; background:#fff;}
 .zoom-render:hover{box-shadow:0 20px 40px rgba(89,61,54,0.2);}
 
